@@ -1,3 +1,3 @@
 ![User diagram](https://github.com/N0nomynous/NS100182533/assets/145754875/02ca9972-d752-48b2-93cc-50d4b200848e)
 
-This image shows the User diagram.
+This image shows the User diagram. The "SpotifyPlaylist" class contains a list of different songs and methods to add/remove/list songs and their play counts. The user then interacts with the programme by starting it, initializing/starting a playlist and then being presented with a menu of options. The user can then select from the options available in the menu. Once an option has been selected, the programme then processes the input accordingly.
