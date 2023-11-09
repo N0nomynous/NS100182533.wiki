@@ -1,0 +1,3 @@
+![ULM Diagram](https://github.com/N0nomynous/NS100182533/assets/145754875/e8d1bfcb-5493-47e2-8502-6aaacb294ada)
+
+This image shows my ULM diagram including the simplified method titles of my code. The 2 classes in my code are the Song class, the Spotify class and the main method. In the "Song" class, it includes methods with constructors, getters as well as setters for the title, artists and also play attributes. The "SpotifyPlaylist" class is including methods used for adding/removing songs, listing all the songs as well as play counts and songs with play counts over a specific threshold. The main method initializes/starts a "SpotifyPlaylist" object and processes the given user input based on the chosen menu option.
