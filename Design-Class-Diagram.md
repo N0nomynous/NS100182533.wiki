@@ -1,3 +1,3 @@
-![Design Class Diagram](https://github.com/N0nomynous/NS100182533/assets/145754875/53656c6f-b238-4a27-ae9b-a8d464b37492)
+![image](https://github.com/N0nomynous/NS100182533/assets/145754875/a5122eea-9b52-49ce-bebc-7072923a3e11)
 
 This is the design of my code as a class diagram. The "SpotifyPlaylist" class has an Arraylist of Song objects and methods for adding/removing and listing songs. The Song class is holding information about a song's title, artist, play count and has getter & setter methods for each field. The getters and setters are not shown in this diagram for convenience.
